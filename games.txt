@@ -1,0 +1,7 @@
+# One line per pack:  Name|File.bin|short note|game numbers
+# Game numbers are the order in the games list, 0 = Snake. * means every game in that build.
+# Lines starting with # are ignored. Six packs maximum.
+All games|AllGames.bin|Everything on the board so far|*
+Quick games|QuickGames.bin|Snake, Tic-Tac-Toe, Whack-a-Mole, Pong|0,5,6,13
+Action games|ActionGames.bin|Dino Run, Table Hockey, Brick Breaker, Sky Flap|8,10,11,17
+Think games|ThinkGames.bin|Tic-Tac-Toe, 2048, Four in a Row|5,9,12
