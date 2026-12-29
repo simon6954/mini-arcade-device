@@ -1,0 +1,5 @@
+# One line per pack:  Name|File.bin|short note|game numbers
+All games|AllGames.bin|Everything|*
+Quick games|QuickGames.bin|Snake, Tic-Tac-Toe, Whack-a-Mole, Pong|0,5,6,13
+Action games|ActionGames.bin|Dino, Hockey, Bricks, Sky Flap, Boxing|8,10,11,17,23
+Think games|ThinkGames.bin|Tic-Tac-Toe, 2048, Four in a Row, Escape, Block Puzzle|5,9,12,19,24
