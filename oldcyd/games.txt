@@ -1,0 +1,6 @@
+# One line per pack:  Name|File.bin|short note|game numbers
+All games|AllGames.bin|Every game in one program|*
+Classic games|ClassicGames.bin|Snake, Whack-a-Mole, Pong, Dino, Sky Flap, Bricks, Hockey, Memory Match, Fruit Slicer|0,6,13,17,11,10,8,26,30
+Board and puzzle|BoardGames.bin|Tic-Tac-Toe, Four in a Row, Chess, 2048, Block Puzzle, Pip's Quest|5,12,7,9,24,16
+Action games|ActionGames.bin|Girder Climb, Cube Dash, Maze Munch, Star Defender, Gate Rush, Simon Says, Tank Duel|1,2,3,4,15,27,29
+Lite 3D games|LiteGames.bin|Block World, Escape, Sky Parkour, Turbo Drive, Cookie Bakery, SD games, Minesweeper, Sokoban|14,19,20,21,22,18,23,25,28
